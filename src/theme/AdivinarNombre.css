@@ -1,0 +1,47 @@
+@import './variables.css';
+
+.AdivinarPokemon {
+    padding-left: var(--PL);
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: "Press Start 2P", monospace;
+    color: var(--pokemon-red);
+}
+
+.input-button {
+    display:flex;
+    gap: 10px;
+}
+
+input {
+    border-radius: 6px;
+    width: 190px;
+    border: 3px solid var(--pokemon-red);
+}
+
+button {
+    border-radius: 6px;
+    border: 3px solid var(--pokemon-red);
+    background-color: #FF000050;
+}
+
+
+
+
+@media (max-width: 768px) {
+    .input-button{
+        display: flex;
+        flex-direction: column;
+    }
+
+    input {
+        height: 50px;
+    }
+}

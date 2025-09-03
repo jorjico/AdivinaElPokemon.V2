@@ -1,0 +1,40 @@
+.home {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  text-align: center;
+  padding: 6rem 1rem 2rem;
+
+}
+
+.home h1 {
+  font-size: 3rem;
+  color: red;
+  font-family: "Press Start 2P", monospace;
+}
+
+.home p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.errorGif {
+  max-width: 360px;
+  width: 100%;
+  height: auto;
+  margin-top: 1rem;
+  border-radius: 12px;
+}
+
+.main-img {
+  width: 40vw;
+  height: auto;
+  margin-top: 1rem;
+  border-radius: 12px;
+}
+
+
+.ColorRed {
+    color: red;
+    font-weight: bold;
+}
+

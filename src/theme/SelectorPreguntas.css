@@ -1,0 +1,17 @@
+.TipoPregunta {
+    display: flex;
+    gap:10px;
+}
+
+label {
+    font-weight: bold;
+    color: var(--pokemon-red)
+}
+
+@media (max-width: 768px) {
+    .TipoPregunta{
+        flex-direction: column;
+        align-items: center;
+    }
+
+}

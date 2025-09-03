@@ -1,0 +1,11 @@
+:root {
+    --color-background: #e6e3e2;
+    --pokemon-red: #FF0000;
+    font-family: 'Noto Sans', sans-serif;
+    --PL: 20px;    
+}
+
+select {
+    border-radius: 6px;
+}
+

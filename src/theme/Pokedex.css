@@ -1,0 +1,37 @@
+@import './variables.css';
+
+.pokedex-container {
+    text-align: center;
+    padding: 20px;
+}
+
+.boton-masPokemon {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--pokemon-red);
+    color: white;
+    cursor: pointer;
+}
+
+.pokedex-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    justify-items: stretch;
+    align-items: start;
+    list-style: none;
+
+}
+
+
+.pokemon-card:hover {
+    transform: scale(1.05);
+}
+
+.boton-masPokemon:hover {
+    color: black;
+}

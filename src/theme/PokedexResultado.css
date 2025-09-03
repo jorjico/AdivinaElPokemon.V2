@@ -1,0 +1,76 @@
+@import './variables.css';
+
+
+
+.pokedex-title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--pokemon-red);
+}
+
+.pokedex-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    justify-items: center;
+    margin-top: 20px;
+}
+
+.pokemon-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    background-color: var(--color-background);
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.pokemon-card:hover {
+    transform: scale(1.05);
+}
+
+.loading {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.imgLoading {
+    width: 50px;
+    height: 50px;
+    animation: rotar 1s linear infinite
+}
+
+.detalle-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.detalle-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 300px;
+}
+
+.detalle-card img {
+    width: 120px;
+    height: auto;
+}
+
+@keyframes rotar {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
